@@ -11,43 +11,43 @@ This repo includes material from the graduate level mechatronics course at Penn 
   <summary> Click to see/unsee </summary>
   <ol>
     <li>
-      <a href="#Lab-1">
+      <a href="#Lab-1-Introduction-to-Computing-Platforms-Arduino-and-Raspberry-Pi-Basics ">
       Lab 1: Introduction to Computing Platforms Arduino & Raspberry Pi Basics 
       </a> 
       This includes the Lab 1 overview document and code for tasks 2 - 5
     </li>
     <li>
-      <a href="#Lab-2">
+      <a href="#Lab-2-Full-Range-Distance-Detector">
       Lab 2: Full Range Distance Detector
       </a>
       This includes the Lab 2 overview document, code for distance detection, code to map the distance to notes, and the final report
     </li>
     <li>
-      <a href="#Lab-3">
+      <a href="#Lab-3-Implementing-Counters">
       Lab 3: Implementing Counters
       </a>
       This includes the Lab 3 overview document, code for tasks 1-3, and the final report
     </li>
     <li>
-      <a href="#Lab-4">
+      <a href="#Lab-4-Design-and-Implement-a-Finite-State-Machine ">
       Lab 4: Design and Implement of Finite-State Machine
       </a>
       This includes the Lab 4 overview document, code for a finite state machine for a two-floor elevator, and the final report
     </li>
     <li>
-      <a href="#Lab-5">
+      <a href="#Lab-5-Visual-Servoing">
       Lab 5: Visual Servoing
       </a>
       This includes the Lab 5 overview document, Arduino and Python code to track a tennis ball and map its location to a servo motor, and the final report
     </li>
     <li>
-      <a href="#Lab-6">
+      <a href="#Lab-6-Wall-Following">
       Lab 6: Wall Following
       </a>
       This includes the Lab 6 overview document, code for tasks 3 and 4, and the final report
     </li>
     <li>
-      <a href="#Final-Competition-Lab">
+      <a href="#Competition-Lab-Maze-Search-and-Rescue-Robot">
       Competition Lab: Maze Search and Rescue Robot
       </a>
       This includes the Competition lab overview document, code used for the competition, and the final report
@@ -56,8 +56,7 @@ This repo includes material from the graduate level mechatronics course at Penn 
 </details>
 <a href="#Penn-State-Graduate-Level-Mechatronics-Class">Back to top</a>
 
-# Lab 1
-## Introduction to Computing Platforms Arduino & Raspberry Pi Basics 
+# Lab 1: Introduction to Computing Platforms Arduino and Raspberry Pi Basics 
 <details close>
 <summary> Click to see/unsee </summary>
 <ol>
@@ -102,8 +101,7 @@ This repo includes material from the graduate level mechatronics course at Penn 
 </details>
 <a href="#Penn-State-Graduate-Level-Mechatronics-Class">Back to top</a>
 
-# Lab 2
-## Full Range Distance Detector
+# Lab 2: Full Range Distance Detector
 <details close>
 <summary> Click to see/unsee </summary>
 <ol>
@@ -141,8 +139,7 @@ This repo includes material from the graduate level mechatronics course at Penn 
 </details>
 <a href="#Penn-State-Graduate-Level-Mechatronics-Class">Back to top</a>
 
-# Lab 3
-## Implementing Counters
+# Lab 3: Implementing Counters
 <details close>
 <summary> Click to see/unsee </summary>
 <ol>
@@ -187,8 +184,7 @@ This repo includes material from the graduate level mechatronics course at Penn 
 </details>
 <a href="#Penn-State-Graduate-Level-Mechatronics-Class">Back to top</a>
 
-# Lab 4
-## Design and Implement a Finite State Machine 
+# Lab 4: Design and Implement a Finite State Machine 
 <details close>
 <summary> Click to see/unsee </summary>
  <ul>
@@ -217,8 +213,7 @@ This repo includes material from the graduate level mechatronics course at Penn 
 </details>
 <a href="#Penn-State-Graduate-Level-Mechatronics-Class">Back to top</a>
 
-# Lab 5
-## Visual Servoing 
+# Lab 5: Visual Servoing 
 <details close>
 <summary> Click to see/unsee </summary>
 <ol>
@@ -256,8 +251,7 @@ This repo includes material from the graduate level mechatronics course at Penn 
 </details>
 <a href="#Penn-State-Graduate-Level-Mechatronics-Class">Back to top</a>
 
-# Lab 6
-## Wall Following
+# Lab 6: Wall Following
 <details close>
 <summary> Click to see/unsee </summary>
 <ol>
@@ -294,3 +288,35 @@ This repo includes material from the graduate level mechatronics course at Penn 
 </ol>
 </details>
 <a href="#Penn-State-Graduate-Level-Mechatronics-Class">Back to top</a>
+
+# Competition Lab: Maze Search and Rescue Robot 
+<details close>
+<summary> Click to see/unsee </summary>
+<ol>
+ <ul>
+    <li>
+      <a href="">
+     Competition Lab Overview Document
+      </a>
+      <br>
+      This document goes over the rules and expectations of the competition lab
+    </li>
+    <li>
+      <a href="https://github.com/JMitro/ME-545-Mechatronics-Labs/blob/main/Final%20Project/ME545_Maze_Navigation_wallFollowing/ME545_Maze_Navigation_wallFollowing.ino">
+     Competition Code
+      </a>
+      <br>
+      This is the final code used on the robot in competition
+    </li>
+    <li>
+      <a href="https://github.com/JMitro/ME-545-Mechatronics-Labs/blob/main/Final%20Project/ME545_Group5_FinalProject_Report.pdf">
+     Final Report
+      </a>
+      <br>
+      This is the final report for the competition lab
+    </li>
+  </ul>
+</ol>
+</details>
+<a href="#Penn-State-Graduate-Level-Mechatronics-Class">Back to top</a>
+
